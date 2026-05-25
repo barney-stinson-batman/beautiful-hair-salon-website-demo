@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Beautiful Hair Salon — Chinatown, NYC</title>
+  <meta name="description" content="Expert cuts, colour, perms & treatments in Chinatown, New York. Walk-ins welcome. 246 Grand St, 2nd Floor. Call (347) 866-2227."/>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="topbar">
+    <span>Walk-ins always welcome &nbsp;·&nbsp; Mon, Wed, Fri–Sun &nbsp;10am–6pm &nbsp;·&nbsp; <a href="tel:3478662227">(347) 866-2227</a> &nbsp;·&nbsp; English &amp; 中文</span>
+  </div>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">B</div>
+        <div class="logo-text">
+          <span class="logo-name">Beautiful</span>
+          <span class="logo-tagline">Hair Salon · Chinatown NYC</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nl active">Home</a></li>
+        <li><a href="services.html" class="nl">Services</a></li>
+        <li><a href="about.html" class="nl">About</a></li>
+        <li><a href="contact.html" class="nl">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="nav-cta">Book Appointment</a>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-dot"></span>
+        246 Grand St, 2nd Floor · Chinatown, New York
+      </div>
+      <h1 class="hero-h1">
+        Your hair,<br/>
+        <span class="hero-italic">beautifully</span><br/>
+        done.
+      </h1>
+      <p class="hero-desc">Expert cuts, colour, perms and treatments — at prices that make sense. Walk in any day we're open, no appointment needed.</p>
+      <div class="hero-actions">
+        <a href="contact.html" class="btn-primary">Book an Appointment</a>
+        <a href="services.html" class="btn-secondary">See All Services</a>
+      </div>
+      <div class="hero-trust">
+        <div class="ht-item">
+          <strong class="ht-num" data-target="125">0</strong>
+          <span>5-star reviews</span>
+        </div>
+        <div class="ht-divider"></div>
+        <div class="ht-item">
+          <strong class="ht-num">6</strong>
+          <span>days a week</span>
+        </div>
+        <div class="ht-divider"></div>
+        <div class="ht-item">
+          <strong class="ht-num">English</strong>
+          <span>& 中文 spoken</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-aside">
+      <div class="aside-card main-card">
+        <div class="ac-icon">
+          <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="26" cy="26" r="14" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="54" cy="26" r="14" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="26" cy="26" r="5" fill="currentColor"/>
+            <circle cx="54" cy="26" r="5" fill="currentColor"/>
+            <line x1="36" y1="34" x2="72" y2="70" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <line x1="44" y1="34" x2="8" y2="70" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <p>Expert stylists ready for your next look</p>
+      </div>
+      <div class="aside-card small-card accent-card">
+        <div class="sc-label">Walk-ins</div>
+        <div class="sc-value">Always Welcome</div>
+      </div>
+      <div class="aside-card small-card">
+        <div class="sc-label">Open Today</div>
+        <div class="sc-value" id="openStatus">Checking...</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="services-strip">
+    <div class="ss-inner">
+      <span>Haircuts</span><span class="ss-dot">✦</span>
+      <span>Colour</span><span class="ss-dot">✦</span>
+      <span>Highlights</span><span class="ss-dot">✦</span>
+      <span>Balayage</span><span class="ss-dot">✦</span>
+      <span>Perms</span><span class="ss-dot">✦</span>
+      <span>Keratin</span><span class="ss-dot">✦</span>
+      <span>Extensions</span><span class="ss-dot">✦</span>
+      <span>Eyebrow Shaping</span><span class="ss-dot">✦</span>
+      <span>Treatments</span>
+    </div>
+  </div>
+
+  <section class="section services-section">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-label">What We Offer</div>
+        <h2 class="section-title">Every service<br/>your hair needs</h2>
+        <a href="services.html" class="see-all-link">See full service list →</a>
+      </div>
+      <div class="services-grid">
+        <a href="services.html" class="svc-card">
+          <div class="svc-num">01</div>
+          <h3>Cuts & Styling</h3>
+          <p>Precision cuts for women, men and children. Blow-dries and special occasion styling too.</p>
+          <span class="svc-arrow">→</span>
+        </a>
+        <a href="services.html" class="svc-card">
+          <div class="svc-num">02</div>
+          <h3>Colour & Highlights</h3>
+          <p>Full colour, highlights, balayage, root touch-ups and toning — tailored to you.</p>
+          <span class="svc-arrow">→</span>
+        </a>
+        <a href="services.html" class="svc-card">
+          <div class="svc-num">03</div>
+          <h3>Perms & Texture</h3>
+          <p>Classic perms, digital perms, body waves and straightening for lasting texture and shape.</p>
+          <span class="svc-arrow">→</span>
+        </a>
+        <a href="services.html" class="svc-card">
+          <div class="svc-num">04</div>
+          <h3>Treatments</h3>
+          <p>Keratin, deep conditioning, protein and scalp treatments for healthier, shinier hair.</p>
+          <span class="svc-arrow">→</span>
+        </a>
+        <a href="services.html" class="svc-card">
+          <div class="svc-num">05</div>
+          <h3>Hair Extensions</h3>
+          <p>Professionally fitted extensions matched to your natural hair for length and volume.</p>
+          <span class="svc-arrow">→</span>
+        </a>
+        <a href="services.html" class="svc-card">
+          <div class="svc-num">06</div>
+          <h3>Eyebrow & Lash</h3>
+          <p>Eyebrow shaping, tinting and lash services to complete your look.</p>
+          <span class="svc-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section why-section">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-left">
+          <div class="section-label">Why Choose Us</div>
+          <h2 class="section-title">Great hair<br/>shouldn't cost<br/>a fortune.</h2>
+          <p class="why-body">We're a genuine neighbourhood salon in the heart of Chinatown — not a chain, not a franchise. Just skilled stylists who care about making you look and feel great, at prices that work for everyone.</p>
+          <a href="about.html" class="btn-primary">About Our Salon</a>
+        </div>
+        <div class="why-right">
+          <div class="why-point">
+            <div class="wp-icon">✦</div>
+            <div class="wp-body">
+              <strong>Affordable pricing</strong>
+              <p>World-class city, neighbourhood prices. Quality hairdressing that doesn't break the bank.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="wp-icon">✦</div>
+            <div class="wp-body">
+              <strong>Walk-ins always welcome</strong>
+              <p>No need to book weeks in advance. Come in and we'll take care of you.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="wp-icon">✦</div>
+            <div class="wp-body">
+              <strong>All hair types and textures</strong>
+              <p>Our stylists are experienced with every type of hair — straight, curly, coily, fine or thick.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="wp-icon">✦</div>
+            <div class="wp-body">
+              <strong>English & Chinese spoken</strong>
+              <p>Communicate exactly what you want in whichever language you're comfortable with.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="wp-icon">✦</div>
+            <div class="wp-body">
+              <strong>Easy to reach</strong>
+              <p>Right in Chinatown — a short walk from Canal St subway station (J, Z, N, Q, R, W, 6).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reviews-section">
+    <div class="container">
+      <div class="section-head centered">
+        <div class="section-label">Client Reviews</div>
+        <h2 class="section-title">People love us</h2>
+        <div class="star-row">★★★★★ <span>125+ reviews on Yelp</span></div>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p>"Absolutely love this hidden gem. Got a full cut and colour for a fraction of what I'd pay uptown. The stylist really listened to what I wanted and nailed it."</p>
+          <div class="review-author">Sarah M. &nbsp;·&nbsp; Lower East Side</div>
+        </div>
+        <div class="review-card featured-review">
+          <div class="review-stars">★★★★★</div>
+          <p>"Best kept secret in Chinatown. I've been coming here for two years — they always do an incredible job. My highlights always come out perfect."</p>
+          <div class="review-author">Jenny K. &nbsp;·&nbsp; Brooklyn</div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p>"So friendly and professional. Walked in without an appointment and was seated within 10 minutes. My hair has never looked this good — and at this price!"</p>
+          <div class="review-author">Mike R. &nbsp;·&nbsp; Manhattan</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-box">
+        <div class="cta-left">
+          <h2>Ready for your best hair day?</h2>
+          <p>Walk in or book ahead — we're happy either way.</p>
+        </div>
+        <div class="cta-right">
+          <a href="contact.html" class="btn-primary">Book Appointment</a>
+          <a href="tel:3478662227" class="btn-phone">(347) 866-2227</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col brand-col">
+          <div class="footer-logo">Beautiful Hair Salon</div>
+          <p>A genuine neighbourhood salon in the heart of Chinatown, New York City. Walk-ins always welcome.</p>
+          <div class="footer-langs">English · 中文</div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact & Book</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <div class="footer-hours">
+            <div class="fh"><span>Monday</span><span>10am – 6pm</span></div>
+            <div class="fh closed"><span>Tuesday</span><span>Closed</span></div>
+            <div class="fh"><span>Wednesday</span><span>10am – 6pm</span></div>
+            <div class="fh closed"><span>Thursday</span><span>Closed</span></div>
+            <div class="fh"><span>Friday</span><span>10am – 6pm</span></div>
+            <div class="fh"><span>Saturday</span><span>10am – 6pm</span></div>
+            <div class="fh"><span>Sunday</span><span>10am – 6pm</span></div>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-list">
+            <a href="tel:3478662227">(347) 866-2227</a>
+            <p>246 Grand St, Suite 202<br/>New York, NY 10002<br/>2nd Floor</p>
+            <p>🚇 Canal St — J, Z, N, Q, R, W, 6</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Beautiful Hair Salon · Chinatown, NYC · All rights reserved</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

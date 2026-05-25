@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact & Book — Beautiful Hair Salon NYC</title>
+  <meta name="description" content="Book an appointment or walk in at Beautiful Hair Salon, 246 Grand St 2nd Floor, Chinatown NYC. Call (347) 866-2227."/>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="topbar">
+    <span>Walk-ins always welcome &nbsp;·&nbsp; Mon, Wed, Fri–Sun &nbsp;10am–6pm &nbsp;·&nbsp; <a href="tel:3478662227">(347) 866-2227</a> &nbsp;·&nbsp; English &amp; 中文</span>
+  </div>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <div class="logo-mark">B</div>
+        <div class="logo-text">
+          <span class="logo-name">Beautiful</span>
+          <span class="logo-tagline">Hair Salon · Chinatown NYC</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nl">Home</a></li>
+        <li><a href="services.html" class="nl">Services</a></li>
+        <li><a href="about.html" class="nl">About</a></li>
+        <li><a href="contact.html" class="nl active">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="nav-cta">Book Appointment</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Contact</div>
+      <h1 class="page-h1">Book or Drop In</h1>
+      <p class="page-sub">Call us, send a message, or simply walk through the door — we're always happy to see you.</p>
+    </div>
+  </section>
+
+  <section class="section contact-section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <div class="contact-form-col">
+          <h2 class="section-title">Send us a message</h2>
+          <p class="form-intro">Fill in your details and we'll get back to you to confirm. Or just walk in — no appointment needed.</p>
+
+          <form class="the-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-name">Your Name *</label>
+                <input type="text" id="f-name" placeholder="Full name" required/>
+                <span class="form-err" id="nameErr"></span>
+              </div>
+              <div class="form-group">
+                <label for="f-phone">Phone Number</label>
+                <input type="tel" id="f-phone" placeholder="(212) 000-0000"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="f-email">Email Address *</label>
+              <input type="email" id="f-email" placeholder="you@email.com" required/>
+              <span class="form-err" id="emailErr"></span>
+            </div>
+            <div class="form-group">
+              <label for="f-service">Service You're Interested In</label>
+              <select id="f-service">
+                <option value="">Select a service...</option>
+                <option>Women's Haircut</option>
+                <option>Men's Haircut</option>
+                <option>Children's Haircut</option>
+                <option>Full Colour</option>
+                <option>Highlights</option>
+                <option>Balayage</option>
+                <option>Root Touch-Up</option>
+                <option>Colour Correction</option>
+                <option>Classic Perm</option>
+                <option>Digital Perm</option>
+                <option>Keratin Treatment</option>
+                <option>Deep Conditioning</option>
+                <option>Hair Extensions</option>
+                <option>Eyebrow Shaping</option>
+                <option>Other / Not Sure</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="f-date">Preferred Day & Time</label>
+              <input type="text" id="f-date" placeholder="e.g. Saturday afternoon, any weekday"/>
+            </div>
+            <div class="form-group">
+              <label for="f-msg">Message *</label>
+              <textarea id="f-msg" rows="5" placeholder="Tell us anything helpful — hair type, what you're going for, any questions..." required></textarea>
+              <span class="form-err" id="msgErr"></span>
+            </div>
+            <button type="submit" class="btn-primary btn-full" id="submitBtn">
+              <span id="btnTxt">Send Message</span>
+              <span id="btnLoad" style="display:none">Sending...</span>
+            </button>
+            <div class="form-success" id="formSuccess" style="display:none">
+              <div class="fs-icon">✓</div>
+              <h3>Message received!</h3>
+              <p>We'll be in touch soon to confirm your appointment. Or feel free to just walk in — we'd love to see you.</p>
+            </div>
+          </form>
+        </div>
+
+        <div class="contact-info-col">
+
+          <div class="info-block call-block">
+            <div class="ib-label">Prefer to call?</div>
+            <a href="tel:3478662227" class="big-phone">(347) 866-2227</a>
+            <p>We're available during opening hours — or just walk in, no call needed.</p>
+          </div>
+
+          <div class="info-block">
+            <div class="ib-label">Address</div>
+            <p class="ib-main">246 Grand Street, Suite 202<br/>New York, NY 10002</p>
+            <p class="ib-note"><strong>2nd Floor</strong> — look for the entrance on Grand St and head upstairs</p>
+          </div>
+
+          <div class="info-block">
+            <div class="ib-label">Subway</div>
+            <p class="ib-main">Canal St station</p>
+            <p class="ib-note">J, Z, N, Q, R, W, 6 lines — a short walk down Grand Street</p>
+          </div>
+
+          <div class="info-block">
+            <div class="ib-label">Opening Hours</div>
+            <div class="info-hours">
+              <div class="ih-row"><span>Monday</span><span>10am – 6pm</span></div>
+              <div class="ih-row ih-closed"><span>Tuesday</span><span>Closed</span></div>
+              <div class="ih-row"><span>Wednesday</span><span>10am – 6pm</span></div>
+              <div class="ih-row ih-closed"><span>Thursday</span><span>Closed</span></div>
+              <div class="ih-row"><span>Friday</span><span>10am – 6pm</span></div>
+              <div class="ih-row"><span>Saturday</span><span>10am – 6pm</span></div>
+              <div class="ih-row"><span>Sunday</span><span>10am – 6pm</span></div>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <div class="ib-label">Language</div>
+            <p class="ib-main">English · 中文</p>
+            <p class="ib-note">We're happy to assist in either language — whichever you're most comfortable with.</p>
+          </div>
+
+          <div class="map-wrap">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.0!2d-73.9940971!3d40.7184384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2597f566f3fc5%3A0xe643597c97f4cf9e!2s246+Grand+St+%23202%2C+New+York%2C+NY+10002!5e0!3m2!1sen!2sus!4v1"
+              width="100%" height="240"
+              style="border:0; border-radius:10px;"
+              allowfullscreen="" loading="lazy"
+              title="Beautiful Hair Salon map">
+            </iframe>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col brand-col">
+          <div class="footer-logo">Beautiful Hair Salon</div>
+          <p>A genuine neighbourhood salon in the heart of Chinatown, New York City. Walk-ins always welcome.</p>
+          <div class="footer-langs">English · 中文</div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact & Book</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <div class="footer-hours">
+            <div class="fh"><span>Monday</span><span>10am – 6pm</span></div>
+            <div class="fh closed"><span>Tuesday</span><span>Closed</span></div>
+            <div class="fh"><span>Wednesday</span><span>10am – 6pm</span></div>
+            <div class="fh closed"><span>Thursday</span><span>Closed</span></div>
+            <div class="fh"><span>Friday</span><span>10am – 6pm</span></div>
+            <div class="fh"><span>Saturday</span><span>10am – 6pm</span></div>
+            <div class="fh"><span>Sunday</span><span>10am – 6pm</span></div>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-list">
+            <a href="tel:3478662227">(347) 866-2227</a>
+            <p>246 Grand St, Suite 202<br/>New York, NY 10002<br/>2nd Floor</p>
+            <p>🚇 Canal St — J, Z, N, Q, R, W, 6</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Beautiful Hair Salon · Chinatown, NYC · All rights reserved</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
